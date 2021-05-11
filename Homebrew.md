@@ -1,0 +1,15 @@
+|自制软件|地址|
+|--|--|
+|Lockpick|https://github.com/shchmue/Lockpick_RCM/releases|
+|aio-updater|https://github.com/HamletDuFromage/AIO-switch-updater/releases/|
+|nxshell|http://github.com/joel16/NX-Shell|
+|Awoo-Installer|https://github.com/Huntereb/Awoo-Installer/releases|
+|Dbi|https://github.com/rashevskyv/dbi/releases|
+|JKSV|https://github.com/J-D-K/JKSV/releases/|
+|EdiZon|http://github.com/WerWolv/EdiZon/releases<br>https://github.com/tomvita/EdiZon-SE/releases|
+|Checkpoint|http://github.com/FlagBrew/Checkpoint/releases<br>https://github.com/SciresM/Checkpoint/releases/|
+|goldleaf|http://github.com/XorTroll/Goldleaf/releases|
+|nxmtp|http://github.com/liuervehc/nxmtp/releases|
+|NxNandManager|https://github.com/eliboa/NxNandManager/releases|
+|NSC_BUILDER|https://github.com/julesontheroad/NSC_BUILDER|
+|tinfoil|http://tinfoil.io/|
