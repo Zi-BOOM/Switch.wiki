@@ -2,13 +2,18 @@
 
   * [大气层](Atmosphere)
 
+  * [引导](Bin)
+
   * [自制软件](Homebrew)
 
-  * 电脑工具
+  * [电脑工具](PCSOftware)
 
-  * 金手指
+  * [整合包](Package)
 
-* 整合包
 
 * 教程
+
+  * [大神教程](Guide)
+
+  * [我的教程](Steps)
 
