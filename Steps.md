@@ -36,7 +36,7 @@ dmnt_cheats_enabled_by_default = u8!0x0
 
 * atmosphere\hosts\emummc.txt
 
- [emummc.txt](https://github.com/Zi-BOOM/Switch/blob/main/atmosphere/hosts/emummc.txt)
+:link: [emummc.txt](https://github.com/Zi-BOOM/Switch/blob/main/atmosphere/hosts/emummc.txt)
 
 
 ## 制作虚拟系统
