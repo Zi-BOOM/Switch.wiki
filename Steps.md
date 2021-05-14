@@ -33,13 +33,10 @@ dmnt_cheats_enabled_by_default = u8!0x0
 ; override_address_space=39_bit
 ; override_key_0=!R
 ```
-:bulb: 这里的配置可以使用
 
 * atmosphere\hosts\emummc.txt
 
 :globe_with_meridians: [emummc.txt](https://github.com/Zi-BOOM/Switch/blob/main/atmosphere/hosts/emummc.txt)
-
-:bulb: 屏蔽服务器用的
 
 
 ## 制作虚拟系统
