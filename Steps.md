@@ -15,14 +15,14 @@
 :bulb: 建议方式一大气层原生引导,这样可以使用tinfoil来查看黑商店
 
 ## 配置文件
-`atmosphere\config\system_settings.ini`
+* atmosphere\config\system_settings.ini
 ```ini
 [atmosphere]
 ; 金手指edzion的bug就是自动开启金手指,关掉就行
 dmnt_cheats_enabled_by_default = u8!0x0
 ```
 
-`atmosphere\config\override_config.ini`
+* atmosphere\config\override_config.ini
 ```ini
 [hbl_config]
 ; Program Specific Config
@@ -35,7 +35,7 @@ dmnt_cheats_enabled_by_default = u8!0x0
 ```
 :bulb: 这里的配置可以使用
 
-`atmosphere\hosts\emummc.txt`
+* atmosphere\hosts\emummc.txt
 
 :globe_with_meridians: [emummc.txt](https://github.com/Zi-BOOM/Switch/blob/main/atmosphere/hosts/emummc.txt)
 
