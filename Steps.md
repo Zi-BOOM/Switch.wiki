@@ -44,4 +44,4 @@ dmnt_cheats_enabled_by_default = u8!0x0
 2. 使用`hekate_ctcaer.bin`引导开机
 3. 制作虚拟系统网上一堆教程不赘述
 
-:bulb: 我使用的大气层原生引导,hekate只用来做引导用,所以没配置什么
+:bulb: 我使用的大气层原生引导,hekate只用来做双系统用,所以没配置什么
