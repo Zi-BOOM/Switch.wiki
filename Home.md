@@ -20,7 +20,7 @@
 ## hekate_ctcaer
 还有就是通过hekate的[hekate_ctcaer.bin](https://github.com/CTCaer/hekate/releases),这样还有两个分支:
 
-* **chain-boot** : 一个是chain-boot fusee-primary.bin二次引导大气层原生.
+* **chain-boot** : 一个是chain-boot fusee-primary.bin二次引导大气层原生.  
 * **fss0** : Hekate使用fusee-secondary引导大气层,这种不能使用Tinfoil.
 
 ## 差异
@@ -32,8 +32,9 @@
 >[Fusee-Primary vs FSS0/Hekate](https://github.com/Team-Neptune/DeepSea/wiki/Boot-methods)
 
 # 安装游戏
-我个人推荐的是[DBI](https://github.com/rashevskyv/dbi/releases),除了界面简陋一点,是功能最全面的也是更新最及时的.  
-它可以USB,U盘,网络安装,xci,nsp,nsz格式也都支持.
+我个人推荐的是[DBI](https://github.com/rashevskyv/dbi/releases),除了界面简陋一点,是功能最全面的也是更新最及时的.    
+它可以USB,U盘,网络安装,xci,nsp,nsz格式也都支持.  
+除此之外DBI还可以删除冗余的文件
 
 # 黑商店
 为什么我使用fusee-primary.bin来引导除了强迫症外,还有一点是可以使用Tinfoil.  
