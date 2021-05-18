@@ -4,11 +4,11 @@
 大家完全可以自己动手自制整合包.
 
 # 整合
-## Atmosphere和pathes
-其实大气层整合的关键就是一个[Atmosphere](https://github.com/Atmosphere-NX/Atmosphere/releases)和[pathes](https://github.com/ITotalJustice/patches/releases),至此就可以已经算破解了.
+## Atmosphere和patches
+其实大气层整合的关键就是一个[Atmosphere](https://github.com/Atmosphere-NX/Atmosphere/releases)和[pathes](https://github.com/ITotalJustice/patches/releases),至此就可以已经可以玩游戏了.
 
 ## hekate
-[hekate](https://github.com/ITotalJustice/patches/releases)我只用来制作虚拟系统,之后并没使用它提供的引导
+[hekate](https://github.com/ITotalJustice/patches/releases)我只用来制作虚拟系统,之后并没使用它提供的引导.
 
 ## Homebrew
 整合包还有一部分内容就是[自制软件](Homebrew),我整理了一些常用的.
