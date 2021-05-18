@@ -12,7 +12,7 @@
 * **方式一** : 通过`fusee-primary.bin`来引导原生大气层
 * **方式二** : 通过`hekate_ctcaer.bin`引导hekate,二次引导大气层
 
-:bulb: 建议方式一大气层原生引导,这样可以使用tinfoil来查看黑商店
+:bulb: 建议方式一大气层原生引导,直接可以使用tinfoil来查看黑商店
 
 ## 配置文件
 * atmosphere\config\system_settings.ini
@@ -25,13 +25,24 @@ dmnt_cheats_enabled_by_default = u8!0x0
 * atmosphere\config\override_config.ini
 ```ini
 [hbl_config]
-; Program Specific Config
-; Up to 8 program-specific configurations can be set.
-; These use `program_id_#`, `override_address_space_#`, and `override_key_#`
-; where # is in range [0,7].
-; program_id_0=010000000000100D
-; override_address_space=39_bit
-; override_key_0=!R
+; 设置成了按住L点头像进入自制软件界面
+program_id=0100000000001013
+override_key=L
+```
+* exosphere.ini
+```ini
+; 我的整合包中是没配置这个文件
+[exosphere]
+debugmode=1
+debugmode_user=0
+disable_user_exception_handlers=0
+enable_user_pmu_access=0
+blank_prodinfo_sysmmc=0
+; 隐藏虚拟系统序列号
+blank_prodinfo_emummc=1
+allow_writing_to_cal_sysmmc=0
+log_port=0
+log_baud_rate=115200
 ```
 
 * atmosphere\hosts\emummc.txt
