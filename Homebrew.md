@@ -9,3 +9,4 @@ Checkpoint|http://github.com/FlagBrew/Checkpoint/releases<br>https://github.com/
 JKSV|https://github.com/J-D-K/JKSV/releases/
 aio-updater|https://github.com/HamletDuFromage/AIO-switch-updater/releases/
 tinfoil|http://tinfoil.io/
+hbg|https://thehbg.shop/main.html
