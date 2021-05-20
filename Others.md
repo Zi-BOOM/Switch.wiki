@@ -4,4 +4,4 @@
 OneDrive库|[https://jia666-my.sharepoint.com](https://jia666-my.sharepoint.com/:f:/g/personal/hycbrgpjs_xkx_me/EuIWWx2dfolJsJea7NmZphIBu8s-2Gf-F9xjFgSPOZeXzw)
 成都电玩|http://cdtkdw.com/forum.php
 翼风社区|http://forum.slieny.com/ 
-FTP|ftp://192.168.137.168:5000/ 
+联机|http://www.lan-play.com
