@@ -1,4 +1,4 @@
-自制软件|网址
+引导|网址
 --|--
 fusee-primary|https://github.com/Atmosphere-NX/Atmosphere/releases
 hekate_ctcaer|https://github.com/CTCaer/hekate/releases
